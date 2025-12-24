@@ -1,13 +1,23 @@
+@font-face {
+    font-family: 'emoji';
+    src: url('/fontes/EmojiFont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
 body{
+    line-height: 2.5cap;
     background-color: black;
-    display: flexbox;
+    display: flex;
+    flex-direction: column;
+    color: white;
 }
 header{
     border: 4px solid rgb(104, 104, 233);
     color: greenyellow;
-    width: 97vw;
-    padding: 2% 0 0 2%;
-    display: flexbox;
+    width: 96vw;
+    padding: 2% 0 1% 2%;
+    display: flex;
+    flex-direction: column;
     
 }
 .cabecalho{
@@ -19,13 +29,13 @@ header{
     width: 20%;
 }
 .myname {
-  font-family: "Workbench", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings:
-    "BLED" 0,
-    "SCAN" 0;
+    font-family: "Workbench", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "BLED" 0,
+        "SCAN" 0;
     text-indent: 15%;
     
 }
@@ -37,12 +47,22 @@ header{
     width: 73.5vw;
     height: 53vh;
 }
-h2 {
-  font-family: "Jacquard 12", system-ui;
-  font-weight: 400;
+.emo {
+  font-family: 'emoji', 'Times New Roman', Times, serif;
+  font-weight: normal;
   font-style: normal;
+  color: white;
 }
-
+h1{
+    color: rgb(212, 12, 119);
+    font-family: "Workbench", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "BLED" 0,
+        "SCAN" 0;
+}
 p{
     font-size: 16pt;
     color: white;
@@ -55,6 +75,23 @@ p{
         "SCAN" 0;
 }
 section{
-    margin: 0;
+    display: flex;
+}
+.contatos{
+    border: 4px solid rgb(104, 104, 233);
+    width: 22vw;
+    height: 39vh;
+    padding: 1%;
+    display: flexbox;
+    flex-direction: row;
+
+}
+.sobre{
+    border: 4px solid rgb(104, 104, 233);
+    width: 100%;
+    height: 100%;
+    padding: 1% 1% 2% 1%;
+    display: flex;
+    flex-direction: column;
 }
 
