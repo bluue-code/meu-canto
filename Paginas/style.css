@@ -75,23 +75,30 @@ p{
         "SCAN" 0;
 }
 section{
-    display: flex;
+    display: flexbox;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    
+}
+section < .contatos{
+    flex-direction: row;
 }
 .contatos{
     border: 4px solid rgb(104, 104, 233);
     width: 22vw;
     height: 39vh;
     padding: 1%;
-    display: flexbox;
-    flex-direction: row;
+
+}
+section < .sobre{
+    margin: 0;
 
 }
 .sobre{
     border: 4px solid rgb(104, 104, 233);
-    width: 100%;
+    width: 60%;
     height: 100%;
     padding: 1% 1% 2% 1%;
-    display: flex;
-    flex-direction: column;
 }
 
